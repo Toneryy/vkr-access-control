@@ -27,7 +27,7 @@
 <bpmn:serviceTask id="C5" name="Применить операции через REST API (FR-07)"><bpmn:incoming>Flow_12</bpmn:incoming><bpmn:outgoing>Flow_14</bpmn:outgoing><bpmn:multiInstanceLoopCharacteristics isSequential="true"/></bpmn:serviceTask>
 <bpmn:boundaryEvent id="B1" name="Отказ GitLab" attachedToRef="C5"><bpmn:outgoing>Flow_16</bpmn:outgoing><bpmn:errorEventDefinition id="B1_err"/></bpmn:boundaryEvent>
 <bpmn:serviceTask id="C7" name="Обновить копию, отметить невыполненное в журнале"><bpmn:incoming>Flow_16</bpmn:incoming><bpmn:outgoing>Flow_17</bpmn:outgoing></bpmn:serviceTask>
-<bpmn:endEvent id="E3" name="Применено не полностью"><bpmn:incoming>Flow_17</bpmn:incoming></bpmn:endEvent>
+<bpmn:endEvent id="E3" name="Применение не завершено"><bpmn:incoming>Flow_17</bpmn:incoming></bpmn:endEvent>
 <bpmn:serviceTask id="C6" name="Обновить копию и журнал (FR-08, NFR-03)"><bpmn:incoming>Flow_14</bpmn:incoming><bpmn:outgoing>Flow_15</bpmn:outgoing></bpmn:serviceTask>
 <bpmn:endEvent id="E1" name="Права изменены"><bpmn:incoming>Flow_15</bpmn:incoming></bpmn:endEvent>
 <bpmn:sequenceFlow id="Flow_1" name="" sourceRef="S" targetRef="R1"/>
